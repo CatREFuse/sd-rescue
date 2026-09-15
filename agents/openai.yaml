@@ -1,0 +1,4 @@
+interface:
+  display_name: "SD Rescue · 存储卡照片救援"
+  short_description: "诊断损坏照片并恢复未覆盖的已删图片，记录证据并验证完整像素"
+  default_prompt: "使用 $sd-rescue 恢复存储卡中的损坏或已删除照片，保全原卡并验证完整性。"
