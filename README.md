@@ -85,4 +85,4 @@ Use a new output directory for each run. No real card or user photograph is requ
 
 ## License
 
-A project license has not yet been selected. Third-party tools retain their own licenses and are not bundled with this repository.
+Original project source code and documentation are licensed under [MITNC-1.0](LICENSE). Third-party tools retain their own licenses and are not bundled with this repository.
